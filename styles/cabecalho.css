@@ -2,7 +2,7 @@
 
 .header {
     width: 100%;
-    background: #FAFAFA;
+    backdrop-filter: blur(4px);
     border-bottom: 1px solid #e5e5e5;
     top: 0;
     left: 0;
@@ -20,7 +20,7 @@
 
 /* ---------- Logo ---------- */
 .logo img {
-    width: 220px;
+    width: 170px;
 }
 
 /* ---------- Menu Desktop ---------- */

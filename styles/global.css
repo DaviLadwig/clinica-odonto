@@ -9,3 +9,53 @@ body{
     width: 100%;
     height: 100%;
 }
+
+html{
+        scroll-behavior: smooth;    
+
+}
+
+:root {
+  --reveal-duration: 700ms;
+  --reveal-easing: cubic-bezier(.2,.9,.3,1);
+}
+
+/* Estado inicial — elemento presente no fluxo, mas invisível */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--reveal-duration) var(--reveal-easing),
+              transform var(--reveal-duration) var(--reveal-easing);
+  will-change: opacity, transform;
+  visibility: visible; /* importante: não usar hidden/none */
+}
+
+/* Quando estiver dentro do viewport */
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* variações (aplicar junto com .reveal, por exemplo class="reveal slide-left") */
+.slide-left { transform: translateX(-30px); }
+.slide-right { transform: translateX(30px); }
+.fade-up { transform: translateY(24px); } /* já default */
+.scale-in { transform: scale(.95); }
+
+/* Quando ativo, zera transform independente da variação */
+.reveal.is-visible.slide-left,
+.reveal.is-visible.slide-right,
+.reveal.is-visible.scale-in {
+  transform: none;
+}
+
+/* Preferências de usuário (acessibilidade) */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.is-visible {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
