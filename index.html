@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Isabel Meireles</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/phosphor-icons@1.4.2/src/css/icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/dra.isabel_logo-removebg-preview.png" alt="logo-png-dra.Isabel">
+            </div>
+
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">A Doutora</a></li>
+                    <li><a href="#">Tratamentos</a></li>
+                    <li><a href="#">Antes e Depois</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </nav>
+
+            <a href="#" class="btn-whats">
+                <img src="images/whatsapp (1).png" class="icon-whats">
+                Agendar
+            </a>
+
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">A Doutora</a></li>
+                <li><a href="#">Tratamentos</a></li>
+                <li><a href="#">Antes e Depois</a></li>
+                <li><a href="#">Contato</a></li>
+
+                <a href="https://wa.me/SEUNUMERO" target="_blank" class="whatsapp-premium">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Agendar no WhatsApp
+                </a>
+
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+
+            <!-- TEXTO -->
+            <div class="hero-text">
+                <h1>Sorrisos transformados com excelência e delicadeza.</h1>
+                <p>
+                    Atendimento odontológico premium conduzido pela
+                    <strong>Dra. Isabel Meireles</strong>, unindo
+                    precisão, estética natural e cuidado humanizado.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#" class="btn-hero-primary">Agendar Consulta</a>
+                    <a href="#" class="btn-hero-outline">WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- IMAGEM -->
+            <div class="hero-image">
+                <!-- coloque sua imagem aqui -->
+                <img src="images/young-female-patient-visiting-dentist-office.jpg" alt="Dra." />
+            </div>
+
+        </div>
+    </section>
+
+    <section class="sobre-doutora">
+        <div class="sobre-container">
+
+            <!-- FOTO DA DOUTORA -->
+            <div class="sobre-image">
+                <img src="images/medium-shot-smiley-dentist-work.jpg" alt="Dra. Nome da Doutora">
+            </div>
+
+            <!-- TEXTO -->
+            <div class="sobre-texto">
+                <h2>Sobre a Doutora</h2>
+
+                <h3>Dra. [Nome da Doutora]</h3>
+
+                <p>
+                    A Dra. Isabel Meireles é especialista em odontologia estética e reabilitação oral,
+                    unindo técnica avançada, precisão e atendimento 100% humanizado.
+                    Dedicada a transformar sorrisos de forma natural e harmoniosa,
+                    oferece tratamentos modernos com foco no bem-estar, conforto e autoestima dos pacientes.
+                </p>
+
+                <p>
+                    Com formação sólida, participação em congressos nacionais e internacionais
+                    e atualizações constantes nas melhores práticas odontológicas,
+                    a doutora entrega resultados que combinam ciência, estética e sensibilidade.
+                </p>
+
+                <ul class="sobre-lista">
+                    <li><span></span> Especialista em Odontologia Estética</li>
+                    <li><span></span> Aperfeiçoamento em Lentes de Contato Dental</li>
+                    <li><span></span> Harmonização Orofacial Avançada</li>
+                    <li><span></span> Certificações nacionais e internacionais</li>
+                    <li><span></span> Atendimento humanizado e acolhedor</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="section-tratamentos">
+        <div class="linha-divisoria"></div>
+
+        <div class="tratamentos-container fade-up">
+            <h2 class="tratamentos-titulo">Tratamentos</h2>
+            <p class="tratamentos-subtitulo">
+                Conheça nossos principais procedimentos realizados com tecnologia e excelência.
+            </p>
+
+            <div class="tratamentos-grid">
+
+                <!-- TRATAMENTO 1 -->
+                <div class="tratamento-card fade-up">
+                    <img src="images/silly-cute-adult-woman-glasses-laughing.jpg" class="tratamento-img"
+                        alt="Lentes de Contato Dental">
+                    <div class="tratamento-content">
+                        <h3>Lentes de Contato Dental</h3>
+                        <p>Lâminas ultrafinas para correção estética e sorriso mais harmônico.</p>
+                    </div>
+                </div>
+
+                <!-- TRATAMENTO 2 -->
+                <div class="tratamento-card fade-up" style="animation-delay: .1s;">
+                    <img src="images/smiling-young-woman-with-braces-teeth.jpg" class="tratamento-img" alt="Ortodontia">
+                    <div class="tratamento-content">
+                        <h3>Ortodontia</h3>
+                        <p>Correção do alinhamento dental com aparelhos modernos ou alinhadores.</p>
+                    </div>
+                </div>
+
+                <!-- TRATAMENTO 3 -->
+                <div class="tratamento-card fade-up" style="animation-delay: .2s;">
+                    <img src="images/front-view-adult-woman-smiling.jpg" class="tratamento-img"
+                        alt="Implantes Dentários">
+                    <div class="tratamento-content">
+                        <h3>Implantes Dentários</h3>
+                        <p>Solução definitiva para reposição de dentes com segurança e naturalidade.</p>
+                    </div>
+                </div>
+
+                <!-- TRATAMENTO 4 -->
+                <div class="tratamento-card fade-up" style="animation-delay: .3s;">
+                    <img src="images/beautiful-young-girl-touching-her-face-youth-skin-care-concept.jpg"
+                        class="tratamento-img" alt="Harmonização Orofacial">
+                    <div class="tratamento-content">
+                        <h3>Harmonização Orofacial</h3>
+                        <p>Procedimentos estéticos para equilíbrio facial e valorização dos traços.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!--BENEFICIOS-->
+    <section class="beneficios">
+        <div class="beneficios-txt">
+            <h1>Beneficios de fazer um tratamento com a Dra. Isabel Meireles</h1>
+        </div>
+
+        <div class="beneficios-container">
+
+            <div class="beneficio-item">
+                <div class="beneficio-img">
+                    <img src="images/dental-chair-with-medical-tools.jpg" alt="Tecnologia Avançada">
+                </div>
+                <h3>Tecnologia Avançada</h3>
+                <p>
+                    Equipamentos modernos que garantem precisão, conforto e resultados superiores em cada procedimento.
+                </p>
+            </div>
+
+            <div class="beneficio-item">
+                <div class="beneficio-img">
+                    <img src="images/cute-woman-cosmetology-reception.jpg" alt="Atendimento Humanizado">
+                </div>
+                <h3>Atendimento Humanizado</h3>
+                <p>
+                    A Dra. oferece uma experiência acolhedora, focada no bem-estar e segurança de cada paciente.
+                </p>
+            </div>
+
+            <div class="beneficio-item">
+                <div class="beneficio-img">
+                    <img src="images/pexels-shvetsa-3845744.jpg" alt="Resultados Naturais">
+                </div>
+                <h3>Resultados Naturais</h3>
+                <p>
+                    Tratamentos estéticos com naturalidade e precisão, elevando sua autoestima de forma elegante.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!--FUNCIONAMENTO-->
+    <section class="portfolio">
+        <div class="portfolio-container">
+
+            <h2 class="portfolio-titulo">Resultados & Procedimentos</h2>
+            <p class="portfolio-subtitulo">Evoluções que transformam sorrisos com naturalidade.</p>
+
+            <div class="portfolio-grid">
+
+                <div class="portfolio-item">
+                    <div class="portfolio-icon">
+                        <i class="ph ph-smiley"></i>
+                    </div>
+                    <h3>Harmonização Facial</h3>
+                    <p>Sorrisos equilibrados e naturais com técnicas avançadas de estética facial.</p>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-icon">
+                        <i class="ph ph-tooth"></i>
+                    </div>
+                    <h3>Lentes de Contato Dental</h3>
+                    <p>Resultados refinados, brancos e alinhados, preservando a estrutura do dente.</p>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-icon">
+                        <i class="ph ph-sparkle"></i>
+                    </div>
+                    <h3>Clareamento Dental</h3>
+                    <p>Procedimentos seguros que entregam brilho e estética instantânea.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--ESTRUTURA DA CLINICA-->
+    <section class="clinica">
+        <div class="clinica-txt">
+            <h1>Estrutura profissional</h1>
+            <span>Veja abaixo nossa estrutura para lhe atender da melhor forma com segurança e higiêne</span>
+        </div>
+
+        <div class="clinica-container">
+
+            <!-- FOTO GRANDE DA ESTRUTURA -->
+            <div class="clinica-foto-principal">
+                <img src="images/dedd6491b8fb71b54e493888ae980e42.jpg" alt="Estrutura da Clínica">
+            </div>
+
+            <!-- MAPA + TEXTO -->
+            <div class="clinica-localizacao">
+                <h2>Localização</h2>
+                <p>Estamos em um ponto de fácil acesso, em uma área segura e tranquila.</p>
+
+                <div class="clinica-mapa">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.9167200640974!2d-46.66232538447461!3d-23.57330146867545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c0b3c030ad%3A0x57b2c573d343577b!2sClínica%20Odontológica!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--ANTES E DEPOIS-->
+    <section class="before-after" id="before-after">
+        <div class="ba-container">
+            <h2>Antes e Depois</h2>
+            <p>Resultados reais que demonstram transformação e qualidade nos tratamentos.</p>
+
+            <div class="ba-grid">
+                <!-- PAR 1 -->
+                <div class="ba-item">
+                    <img src="images/antes-1.png" alt="Antes 1">
+                    <span>Antes</span>
+                </div>
+                <div class="ba-item">
+                    <img src="images/depois-1.png" alt="Depois 1">
+                    <span>Depois</span>
+                </div>
+
+                <!-- PAR 2 -->
+                <div class="ba-item">
+                    <img src="images/antes-2.png" alt="Antes 2">
+                    <span>Antes</span>
+                </div>
+                <div class="ba-item">
+                    <img src="images/depois-2.png" alt="Depois 2">
+                    <span>Depois</span>
+                </div>
+
+                <!-- PAR 3 -->
+                <div class="ba-item">
+                    <img src="images/antes-1.png" alt="Antes 3">
+                    <span>Antes</span>
+                </div>
+                <div class="ba-item">
+                    <img src="images/depois-1.png" alt="Depois 3">
+                    <span>Depois</span>
+                </div>
+
+                <!-- PAR 4 -->
+                <div class="ba-item">
+                    <img src="images/antes-2.png" alt="Antes 4">
+                    <span>Antes</span>
+                </div>
+                <div class="ba-item">
+                    <img src="images/depois-2.png" alt="Depois 4">
+                    <span>Depois</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--CTA-->
+    <section class="cta-form">
+        <div class="cta-container">
+
+            <div class="cta-text">
+                <h2>Agende sua Avaliação</h2>
+                <p>Preencha o formulário e retornaremos o mais rápido possível para confirmar seu atendimento.</p>
+            </div>
+
+            <form class="form-box">
+
+                <div class="input-group">
+                    <label for="nome">Nome completo *</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="telefone">Telefone / WhatsApp *</label>
+                    <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seuemail@exemplo.com">
+                </div>
+
+                <div class="input-group">
+                    <label for="tratamento">Tratamento de Interesse *</label>
+                    <select id="tratamento" required>
+                        <option value="">Selecione uma opção</option>
+                        <option>Clareamento Dental</option>
+                        <option>Lentes de Contato</option>
+                        <option>Implantes Dentários</option>
+                        <option>Ortodontia / Aparelho</option>
+                        <option>Harmonização Facial</option>
+                        <option>Limpeza e Prevenção</option>
+                        <option>Outro</option>
+                    </select>
+                </div>
+
+                <div class="input-group full">
+                    <label for="mensagem">Mensagem / Detalhes</label>
+                    <textarea id="mensagem" rows="4" placeholder="Descreva brevemente o que deseja..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Solicitação</button>
+
+                <a href="https://wa.me/SEUNUMERO" target="_blank" class="btn-whatsapp-cta">
+                    Falar pelo WhatsApp
+                </a>
+
+            </form>
+
+        </div>
+    </section>
+
+
+    <!--RODAPE-->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3><i class="fa-solid fa-tooth"></i> Clínica Odontológica</h3>
+                <p>Cuidando do seu sorriso com excelência e humanidade.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4><i class="fa-solid fa-phone"></i> Contato</h4>
+                <p><i class="fa-brands fa-whatsapp"></i> (00) 00000-0000</p>
+                <p><i class="fa-solid fa-phone"></i> (00) 00000-0000</p>
+                <p><i class="fa-solid fa-envelope"></i> contato@clinica.com</p>
+            </div>
+
+            <div class="footer-col">
+                <h4><i class="fa-solid fa-location-dot"></i> Endereço</h4>
+                <p>Rua Exemplo, 123</p>
+                <p>Cidade - Estado</p>
+            </div>
+
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Clínica Odontológica — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

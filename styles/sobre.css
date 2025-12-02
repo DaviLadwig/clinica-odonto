@@ -1,0 +1,112 @@
+/* ---------------- SOBRE A DOUTORA ---------------- */
+
+.sobre-doutora {
+    width: 100%;
+    background: #FFFFFF;
+    padding-top: 50px;
+    
+}
+
+.sobre-container {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSobre 1s ease forwards;
+}
+
+/* Foto da doutora */
+
+.sobre-texto{
+    padding: 30px;
+}
+.sobre-image img {
+    width: 450px;
+    border-radius: 16px;
+    object-fit: cover;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.08);
+}
+
+/* Textos */
+.sobre-texto h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.6rem;
+    color: #23495C;
+    margin-bottom: 10px;
+}
+
+.sobre-texto h3 {
+    font-size: 1.4rem;
+    color: #C2A878;
+    margin-bottom: 22px;
+    font-weight: 500;
+}
+
+.sobre-texto p {
+    font-size: 1.05rem;
+    color: #424242;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    max-width: 600px;
+}
+
+/* Lista */
+.sobre-lista {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sobre-lista li {
+    font-size: 1.05rem;
+    color: #23495C;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Bolinha dourada premium */
+.sobre-lista li span {
+    width: 10px;
+    height: 10px;
+    background: #C2A878;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Animação */
+@keyframes fadeSobre {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsividade */
+@media (max-width: 950px) {
+
+    .sobre-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-image img {
+        width: 80%;
+        max-width: 420px;
+    }
+
+    .sobre-texto p {
+        margin: auto;
+    }
+
+    .sobre-lista {
+        align-items: center;
+    }
+}

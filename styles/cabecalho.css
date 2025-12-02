@@ -1,0 +1,199 @@
+/* ---------- Base ---------- */
+
+.header {
+    width: 100%;
+    background: #FAFAFA;
+    border-bottom: 1px solid #e5e5e5;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ---------- Logo ---------- */
+.logo img {
+    width: 220px;
+}
+
+/* ---------- Menu Desktop ---------- */
+.nav ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #23495C;
+    font-size: 0.96rem;
+    letter-spacing: .5px;
+    transition: 0.3s ease;
+}
+
+.nav ul li a:hover {
+    color: #C2A878;
+}
+
+/* ---------- WHATSAPP PREMIUM BUTTON ---------- */
+.btn-whats {
+    padding: 9px 20px;
+    border-radius: 30px;
+    border: 1px solid #C2A878;
+    color: #23495C;
+    text-decoration: none;
+    font-size: .9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: .3s ease;
+    box-shadow: 0px 0px 0px rgba(194,168,120,0.3);
+}
+
+.btn-whats:hover {
+    background: #C2A878;
+    color: white;
+    box-shadow: 0px 0px 10px rgba(194,168,120,0.5);
+}
+
+.icon-whats {
+    width: 16px;
+    height: 16px;
+}
+
+/* ---------- Menu Hambúrguer ---------- */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    width: 26px;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 100%;
+    background: #23495C;
+    border-radius: 3px;
+    transition: .4s;
+}
+
+/* ---------- Mobile Nav + ANIMAÇÃO ---------- */
+.mobile-nav {
+    display: none;
+    background: #FAFAFA;
+    border-top: 1px solid #e5e5e5;
+    overflow: hidden;
+
+    /* animação */
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: 0.45s ease;
+}
+
+.mobile-nav.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.mobile-nav ul {
+    list-style: none;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.mobile-nav ul li a {
+    text-decoration: none;
+    font-size: 1.05rem;
+    color: #23495C;
+    font-weight: 500;
+}
+
+/* Botão Whats mobile */
+.whatsapp-premium {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #25d366;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.35);
+    border: 2px solid transparent;
+}
+
+.whatsapp-premium i {
+    font-size: 1.3rem;
+}
+
+/* HOVER */
+.whatsapp-premium:hover {
+    transform: translateY(-3px) scale(1.03);
+    background: #1ebe57;
+    box-shadow: 0 10px 22px rgba(37, 211, 102, 0.45);
+}
+
+/* ANIMAÇÃO AO ENTRAR NO MENU MOBILE */
+.menu-mobile.active .whatsapp-premium {
+    animation: whatsPop 0.45s ease forwards;
+}
+
+@keyframes whatsPop {
+    0% {
+        opacity: 0;
+        transform: translateY(12px) scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* RESPONSIVO — no mobile fica centralizado */
+@media (max-width: 768px) {
+    .whatsapp-premium {
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+    }
+}
+
+
+.hamburger.open span:nth-child(1) {
+    transform: rotate(45deg) translateY(8px);
+}
+
+.hamburger.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+    transform: rotate(-45deg) translateY(-8px);
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 900px) {
+
+    .nav,
+    .btn-whats {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
